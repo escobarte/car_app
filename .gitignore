@@ -45,3 +45,9 @@ app-example
 # signing
 car_release*.jks
 key.properties
+
+# docs / secrets / build artifacts
+docs/about_the_project/SECRETS.md
+*.apk
+.env
+local.properties
