@@ -1,3 +1,5 @@
+Паспорт проекта: docs/about_the_project/README_PROJECT.md
+
 @AGENTS.md
 
 # Журнал работы (CHANGELOG)

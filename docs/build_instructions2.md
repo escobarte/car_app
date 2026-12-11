@@ -1,3 +1,5 @@
+Актуальный порядок сборки: docs/about_the_project/README_PROJECT.md, раздел 11; основной способ: bash build_clean.sh
+
 data (из корня проекта):
 
 bash

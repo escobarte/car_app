@@ -1,8 +1,5 @@
-bash
-cd /mnt/a/car_app
-nano docs/build.md
+Актуальный порядок сборки: docs/about_the_project/README_PROJECT.md, раздел 11; основной способ: bash build_clean.sh
 
-Вставь:
 # Сборка APK (data / clean)
 
 ## Подпись
@@ -41,5 +38,3 @@ cp android/app/build/outputs/apk/release/app-release.apk ~/apk_data.apk
 22.07.2026 — keystore пересоздан (старый пароль засветился на скриншоте).
 Старый файл: `car_release_OLD.jks`. Из-за смены подписи APK, собранные
 до этой даты, не обновляются поверх — только удалить и поставить заново.
-
-Ctrl+O → Enter → Ctrl+X

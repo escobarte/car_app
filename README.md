@@ -1,50 +1,32 @@
-# Welcome to your Expo app 👋
+# MyCarLedger
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Личное приложение для учёта автомобиля: заправки и расход л/100 км, расходы, сервис, напоминания о ТО, статистика по месяцам и годам. Один пользователь, данные только на телефоне (SQLite), без облака. Интерфейс RU/EN.
 
-## Get started
+Паспорт проекта (архитектура, данные, подпись, сборка, техдолг): [docs/about_the_project/README_PROJECT.md](docs/about_the_project/README_PROJECT.md).
 
-1. Install dependencies
+## Стек
 
-   ```bash
-   npm install
-   ```
+React Native 0.81 + Expo SDK 54 (expo-router), TypeScript, expo-sqlite, expo-notifications, i18next. Android, applicationId `com.escobarte.autoapp`, Gradle 8.14.3.
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Запуск локально
 
 ```bash
-npm run reset-project
+cd /mnt/a/car_app
+npm install
+npx expo start -c      # Metro; в Expo Go уведомления отключены
+npm run lint
+npx tsc --noEmit
+node scripts/verify_fuel_consumption.mjs   # также verify_expenses.mjs, verify_reminders.mjs
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Сборка APK
 
-## Learn more
+```bash
+bash build_clean.sh
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Скрипт делает prebuild, восстанавливает подпись и собирает release-APK варианта `clean`; результат копируется в `/mnt/c/Users/Admin/OneDrive/car_apk/1latest_versions_apks`. Нужен `~/keys_backup/key.properties`. Подробности и вариант `data`: раздел 11 паспорта проекта.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Правила работы с Claude Code
 
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+См. `CLAUDE.md` и `AGENTS.md` (git ведёт пользователь вручную, журнал в `docs/CHANGELOG_work.md`).

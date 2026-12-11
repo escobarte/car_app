@@ -179,12 +179,17 @@ Verify-скрипты работают на Node, читают `scripts/fixtures
 
 ## 15. Другие документы
 
+Пути от корня репозитория (из этого файла ссылки идут через `../../`).
+
 | Файл | Что |
 |---|---|
-| `CLAUDE.md`, `AGENTS.md` | Правила для Claude Code: без git, журнал в CHANGELOG, Expo 54 |
-| `docs/STATE.md` | Текущий статус и открытые хвосты |
-| `docs/CHANGELOG_work.md` | Журнал выполненных задач |
-| `docs/ТЗ_приложение_авто_финал.md` | Спецификация |
-| `docs/how_it_works_simple.md`, `how_it_works_tech.md` | Как считает приложение (простая и техническая версии) |
-| `docs/build_instructions*.md` | Заметки по сборке |
-| `docs/about_the_project/SECRETS.md` | Подпись и аккаунты (не в git) |
+| [`CLAUDE.md`](../../CLAUDE.md), [`AGENTS.md`](../../AGENTS.md) | Правила для Claude Code: без git, журнал в CHANGELOG, Expo 54 |
+| [`README.md`](../../README.md) | Короткий вход: стек, запуск, сборка |
+| [`docs/STATE.md`](../STATE.md) | Текущий статус и открытые хвосты |
+| [`docs/CHANGELOG_work.md`](../CHANGELOG_work.md) | Журнал выполненных задач |
+| [`docs/ТЗ_приложение_авто_финал.md`](../ТЗ_приложение_авто_финал.md) | Спецификация |
+| [`docs/how_it_works_simple.md`](../how_it_works_simple.md), [`how_it_works_tech.md`](../how_it_works_tech.md) | Как считает приложение (простая и техническая версии) |
+| [`docs/дизайн_система.md`](../дизайн_система.md) | Цвета и стили (частично устарел, расхождения указаны вверху файла) |
+| [`docs/build_instructions.md`](../build_instructions.md), [`build_instructions2.md`](../build_instructions2.md) | Заметки по сборке (актуальный порядок: раздел 11 этого файла) |
+| [`docs/archive/`](../archive/) | Выполненные промпты этапов 19–22 и ToDo, только история |
+| `SECRETS.md` (рядом с этим файлом) | Подпись и аккаунты (не в git) |
